@@ -406,3 +406,35 @@ h2 em { font-family: var(--serif); font-style: italic; font-weight: 400; }
 [id] { scroll-margin-top: 24px; }
 
 @media (max-width: 359px) { .email { font-size: .98rem; letter-spacing: -.02em; } }
+
+/* Our work: two mounted prints, annotated on paper. */
+.nav-list { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.nav-list a { white-space: nowrap; }
+.work { border-top: 1px solid var(--rule); }
+.work .container { padding-inline: .5rem; }
+.work-head { display: grid; gap: .75rem; margin-bottom: 1.75rem; }
+.work-head h2 { font-family: var(--serif); font-weight: 700; letter-spacing: -.02em; }
+.work-intro { color: var(--muted); max-width: 29rem; }
+.work-grid { display: grid; gap: 1rem; }
+.work-sheet { min-width: 0; padding: clamp(.9rem, 2vw, 1.35rem); background: var(--board); border: 1px solid var(--rule); }
+.work-plate { display: grid; grid-template-columns: minmax(0, 1fr) minmax(49px, 25%); align-items: center; gap: .5rem; min-height: 6.9rem; padding: .9rem clamp(.8rem, 2vw, 1.35rem); background: linear-gradient(140deg, var(--navy-hi), var(--navy) 64%, var(--navy-lo)); color: var(--white); }
+.work-ref { font-size: .68rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--muted-d); }
+.work-plate h3 { margin-top: .23rem; font: 700 clamp(1.28rem, 1rem + 1vw, 1.85rem)/1.13 var(--serif); }
+.work-icon { width: 100%; max-width: 7rem; justify-self: end; }
+.work-detail { margin: 1.05rem 0 .8rem; color: var(--muted); }
+.work-entries { border-top: 3px double var(--ink); }
+.work-entries li { padding: .58rem .1rem; border-bottom: 1px solid var(--rule); font-weight: 650; }
+.work-note { margin-top: .95rem; padding-left: .65rem; border-left: 3px solid var(--sun); font-size: .89rem; color: var(--muted); }
+.work-note strong { color: var(--ink); }
+.work-sites { margin-top: 1.05rem; }
+.work-sites li { padding: .8rem .1rem .23rem; font-weight: 400; }
+.work-sites h4 { margin: 0 0 .12rem; font-size: 1.02rem; }
+.work-sites p { color: var(--muted); }
+.work-sites a { display: inline-flex; align-items: center; gap: .45em; min-height: 44px; color: var(--navy); font-weight: 700; text-underline-offset: .24em; }
+.work-sites a:hover { text-decoration-thickness: 2px; }
+@media (min-width: 720px) {
+  .work .container { padding-inline: 0; }
+  .work-head { grid-template-columns: 1fr 1fr; align-items: end; gap: 1.35rem; }
+  .work-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.35rem; }
+}
+@media (max-width: 359px) { .nav-list a { font-size: .74rem; } }
